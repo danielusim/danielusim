@@ -8,7 +8,7 @@ High-Scale Distributed Storage & Routing: Architected dynamic multi-region write
 
 Systems Performance & Recovery: Engineered snapshot-based index recovery in Java and C++ (resolving out-of-memory crashes and latent corruption) to cut cold-host startup times from >7 hours down to 23 minutes (~18x faster) during high-volume retail traffic.
 
-AI-Powered Developer & Ops Tooling: Built an agentic diagnostics assistant on Amazon Bedrock (Python & React) over vector-indexed wikis, runbooks, and live ticket search with source citations—eliminating 55–60 monthly support interruptions.
+AI-Powered Developer & Ops Tooling: Built an agentic diagnostics assistant on Amazon Bedrock (Python & React) over vector-indexed wikis, runbooks, and live ticket search with source citations.
 
 Automated Change Safety & Blast-Radius Analysis: Integrated pre-execution blast-radius risk verdicts and auditable safety checks into an operator CLI, scaling from a 60-label pilot to ~460,000 production records with fail-open reliability.
 
